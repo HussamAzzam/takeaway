@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+:root {
+    /* Colors */
+    --color-primary: #1b399b;
+    --color-pale-primary: hsl(226, 70%, 36%, 0.3);
+    --color-secondary: #934b00;
+    --color-pale-secondary: hsl(31, 100%, 29%, 0.3);
+    --color-secondary-container: #fd9843;
+    --color-primary-container: #3852b4;
+    --color-background: #fbf8ff;
+    --color-black: #1a1b21;
+    --color-red: #ba1a1a;
+    --color-pale-red: hsl(0, 75%, 42%, 0.3);
+    --color-white: #ffffff;
+
+    /* Border Radius */
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+
+    /* Font Size */
+    --font-size-lg: 48px;
+    --font-size-md: 16px;
+    --font-size-h1: 32px;
+    --font-size-h2: 24px;
+    --font-size-h3: 20px;
+
+    /* Font Family */
+    --font-family-body: "Fredoka", sans-serif;
+}
+body {
+    font-family: var(--font-family-body);
+     width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color: var(--color-background);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+* a {
+    text-decoration: none;
+    font-style: none;
+    color: black;
+}
+* button {
+    border: none;
+    cursor: pointer;
+}
+* input {
+    border: none;
+    outline: none;
+}
+.navbar .active {
+    color: var(--color-secondary);
+}
+header {
+    width: 100%;
+    height: 5rem;
+    padding: 0.1rem 5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+.navbar a {
+    color: var(--color-primary);
+    
+}
+header .profile img {
+    border-radius: 50%;
+}
+.navbar a:hover {
+    text-decoration: underline;
+}

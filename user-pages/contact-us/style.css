@@ -1,0 +1,102 @@
+
+main {
+    width: 100%;
+    display: flex;
+    padding: 2rem 5rem;
+}
+main .left {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+} 
+main .left form {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+main .left form .top {
+    width: 100%;
+    display: flex;
+    gap: 5rem;
+}
+main .left form .submit {
+    position: absolute;
+    bottom: -12rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 15rem;
+    padding: 1rem 3rem;
+    background-color: var(--color-primary);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: var(--radius-xl);
+    cursor: pointer;
+}
+main .left form .submit:hover {
+    opacity: 0.9;
+}
+main .left h1 {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+main .right {
+    width: 40%;
+    padding-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+main .right .title {
+    font-size: 1.3rem;
+    color: var(--color-primary);
+}
+main .right .container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+main .right .container .item {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem;
+}
+main .right .container .item div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+main .right .container .item .name {
+    color: var(--color-primary);
+}
+main .right .container .item .value {
+    font-weight: 500;
+    
+}
+.field {
+    max-width: 35rem;
+    height: 5rem;
+    display: flex;
+    flex-direction: column;
+    color: black;
+}
+.field input ,
+.field textarea{
+    width: 100%;
+    margin-left: 1rem;
+    margin-top: 1rem;
+    font-size: var(--font-size-md);
+    padding: 0.8rem;
+    border: 1px solid hsl(0, 0%, 50%, 0.5);
+    border-radius: var(--radius-xl);
+}
+.field textarea {
+    min-height: 10rem;
+    max-width: 35rem;
+}

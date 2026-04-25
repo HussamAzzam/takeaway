@@ -1,0 +1,136 @@
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 7rem;
+    padding: 3rem 5rem;
+    padding-bottom: 10rem;
+}
+main .header {
+    display: flex;
+    gap: 3rem;
+}
+main .header .left {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+}
+main .header .left .title h1 {
+    width: 100%;
+    font-size: 3rem;
+    color: var(--color-primary);
+    font-weight: 600;
+}
+main .header .left .desc {
+    width: 100%;
+    font-size: var(--font-size-md);
+    line-height: 1.5rem;
+    opacity: 0.7;
+}
+main .header .left .buttons {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem;
+}
+main .header .left .button {
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 3rem;
+    border-radius: var(--radius-xl);
+}
+main .header .left .button:hover {
+    opacity: 0.8;
+}
+main .header .left .start {
+    background-color: var(--color-primary);
+    color: white;
+}
+main .header .left .contact {
+    background-color: white;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+}
+main .header  img {
+    border-radius: var(--radius-xl);
+}
+main .uni{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+main .uni .right {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+main .uni .right h2 {
+    font-size: 2rem;
+    color: var(--color-primary);
+}
+main .uni .right .desc {
+    width: 80%;
+    line-height: 1.5rem;
+    display: flex;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;      
+    font-size: 1.1rem;
+    opacity: 0.7;
+}
+main .uni  img {
+    border-radius: var(--radius-xl);
+}
+main .creators {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 3rem;
+}
+main .creators .title {
+    color: var(--color-primary);
+    font-size: 2rem;
+    font-weight: 600;
+}
+main .creators .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+main .creators .container .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+main .creators .container .item img {
+    border-radius: 50%;
+}
+main .creators .container .item div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+main .creators .container .item div .name {
+    font-size: 1.2rem;
+    color: var(--color-primary);
+    font-weight: 600;
+}
+main .creators .container .item div .tag {
+     font-size: 1rem;
+    color: var(--color-secondary-container);
+    font-weight: 500;
+}

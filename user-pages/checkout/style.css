@@ -1,0 +1,190 @@
+form {
+    position: relative;
+    width: 100%;
+    display: flex;
+    padding: 1rem 5rem;
+    overflow-y: auto;
+}
+
+.left {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1rem;
+    color: var(--color-primary);
+}
+.left h2 {
+    color: black;
+    font-weight: 500;
+}
+.left .top,
+.left .bottom {
+    margin-left: 2rem;
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1rem;
+}
+.left .top .fields-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column; 
+    gap: 1rem;
+}
+.left .top .names{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10rem;
+}
+
+.left .top .bottom-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10rem;
+}
+
+.field {
+    height: 5rem;
+    display: flex;
+    flex-direction: column;
+    color: black;
+}
+.field input {
+    width: 100%;
+    margin-left: 1rem;
+    margin-top: 1rem;
+    font-size: var(--font-size-md);
+    padding: 0.8rem;
+    border: 1px solid hsl(0, 0%, 50%, 0.5);
+    border-radius: var(--radius-xl);
+    
+}
+.street-address {
+    width: 100%;
+}
+
+.left .bottom {
+    width: 100%;
+}
+.left .bottom .bottom-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border: 2px solid var(--color-primary);
+    padding: 1rem 2rem 2rem 2rem;
+    border-radius: var(--radius-xl);    
+}
+.left .bottom .title {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.left .bottom .ci {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.left .bottom .card-number {
+    width: 100%;
+    padding-right: 2rem;
+}
+.left .bottom .ec {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 2rem;
+
+}
+
+
+
+
+
+
+form .right {
+    width: 25%;
+    
+    position: fixed;
+    right: 2rem;
+    top: 11rem;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 2rem;
+    padding: 1rem;
+    border: 3px solid var(--color-pale-primary);
+    border-radius: var(--radius-xl);
+}
+form .right h2{
+    color: var(--color-primary);
+}
+form .right .cost {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+form .right .cost div {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+form .right .cost div p {
+    font-size: var(--font-size-md);
+    font-weight: 500;
+    opacity: 0.6;
+    text-align: end;
+}
+form .right .cost div .value {
+    opacity: 1;
+}
+form .right .cost div .value.free {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+form .right .total {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+form .right .total h2 {
+    font-weight: 500;
+}
+form .right .total p {
+    font-size: var(--font-size-h3);
+    font-weight: 600;
+    color: var(--color-primary);
+}
+form .right .buttons,
+ form .right .buttons a {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+form .right .buttons .order-button, .continue-button  {
+    width: 100%;
+    font-size: 1rem;
+    padding: 1rem;
+    border-radius: var(--radius-xl);
+    cursor: pointer;
+}
+form .right .buttons .order-button:hover, .continue-button:hover {
+    opacity: 0.8;
+}
+form .right .buttons .order-button {
+    color: var(--color-white);
+    background-color: var(--color-secondary);
+    font-weight: 600;
+    
+}
+

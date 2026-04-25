@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../../variables.css">
+    <title>Takeaway</title>
+</head>
+<body>
+    <header>
+        <a href="../home-page/index.html">
+            <h1 class="logo">
+                <span style="color: var(--color-primary-container);">Take</span><span style="color: var(--color-secondary-container);">away</span> 
+            </h1>
+        </a>
+        <div class="navbar">
+            <a href="../about-us/index.html">About Us</a>
+            <a href="../contact-us/index.html">Contact Us</a>
+            <a href="../feedback/index.html">Feedback</a>
+            <a href="../comments/index.html">Comments</a>
+        </div>
+        <div class="profile">
+            <a href="../user-profile/index.html">
+                <img src="../../images/avatar.jpg" alt="profile" width="60">
+            </a>
+        </div>
+    </header>
+    <form method="POST" id="form">
+        <div class="left">
+            <h1>Checkout</h1>
+            <div class="top">
+                <h2>
+                    Shipping Address
+                </h2>
+                <div class="fields-container">
+                    <div class="names">
+                        <div class="name field">
+                            <label for="user-first-name">First Name</label>
+                            <input type="text" name="first-name" id="user-first-name" placeholder="John">
+                        </div>
+                        <div class="name field">
+                            <label for="user-name">Last Name</label>
+                            <input type="text" name="last-name" id="user-last-name" placeholder="Doe">
+                        </div>
+                    </div>
+                    <div class="street-address field">
+                        <label for="user-street-address">Street Address</label>
+                        <input type="text" name="street-address" id="user-street-address" placeholder="123 Collegiate Ave">
+                    </div>
+                    <div class="bottom-info">
+                        <div class="city field">
+                            <label for="user-city">City</label>
+                            <input type="text" name="city" id="user-city" placeholder="Compus City">
+                        </div>
+                        <div class="zip field">
+                            <label for="user-zip">ZIP Code</label>
+                            <input type="text" name="zip" id="user-zip" placeholder="10001">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom">
+                <h2>
+                    Payment Method
+                </h2>
+                <div class="bottom-container">
+                    <div class="ci">
+                        <p class="title">
+                        Credit or Debit Card
+                        </p>
+                        <img src="../../icons/credit.png" alt="credit" width="30">
+                    </div>
+                    
+                    <div class="field card-number">
+                        <label for="user-card-number">Card Number</label>
+                        <input type="text" name="card-number" id="user-card-number" placeholder="0000 0000 0000 0000">
+                    </div>
+                    <div class="ec">
+                        <div class="field">
+                            <label for="user-ex-date">Expiry Date</label>
+                            <input type="text" name="ex-date" id="user-ex-date" placeholder="MM/YY">
+                        </div>
+
+                        <div class="field">
+                            <label for="user-cvv">CVV</label>
+                            <input type="text" name="cvv" id="user-cvv" placeholder="***">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <h2>Order Summary</h2>
+            <div class="cost">
+                <div>
+                    <p>subtotal</p><p class="value">$428.99</p>
+                </div>
+                <div>
+                    <p>Tax (8%)</p><p class="value">$34.99</p>
+                </div>
+                <div>
+                    <p>Shipping</p><p class="value free">FREE</p>
+                </div>
+            </div>
+            <div class="total">
+                <h2>Total</h2>
+                <p>$463.31</p>
+            </div>
+            <div class="buttons">
+                <input type="submit" value="Place Order" class="order-button">
+            </div>
+        </div>
+    </form>
+    <script>
+        const form = document.getElementById("form");
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+        })
+    </script>
+</body>
+</html>

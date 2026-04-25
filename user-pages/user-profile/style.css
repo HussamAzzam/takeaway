@@ -1,0 +1,140 @@
+main {
+    position: relative;
+    width: 100%;
+    padding: 1rem 5rem;
+    display: flex;
+    gap: 2rem;
+}
+.left {
+    position: fixed;
+    left: 0;
+    top: 8rem;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;overflow: hidden;
+}
+.left .header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+.left .header .name {
+    font-size: var(--font-size-h3);
+    font-weight: 600;
+}
+.left .header .email {
+    font-size: var(--font-size-md);
+    opacity: 0.6;
+}
+
+.left .info {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 0.5rem;
+}
+.left .info div {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    
+}
+.left .info div p {
+    font-size: var(--font-size-md);
+    opacity: 0.6;
+}
+.left button {
+    width: 80%;
+    height: 3rem;
+    background-color: var(--color-primary);
+    color: white;
+    font-size: 1.2rem;
+    border-radius: var(--radius-xl);
+}
+.left button:hover {
+    opacity: 0.9;
+}
+.right {
+    position: absolute;
+    left: 28%;
+    top: 3rem;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    overflow-y: auto;
+}
+.right .orders-container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    padding: 0 3rem;
+}
+.right .order {
+    position: relative;
+    width: 100%;
+    height: 6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;    
+    padding-left: 1rem;
+}
+.right .order::before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    content: '';
+    background-color: var(--color-primary);
+    border-radius: 1rem;
+}
+.right .order .order-left {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+.right .order .order-left .title {
+    display: flex;
+     flex-direction: column;
+     gap: 0.3rem;
+     font-weight: 600;
+}
+.right .order .order-left .title .id {
+    color: var(--color-primary);
+}
+.right .order .order-left .list {
+    display: flex;
+    align-items: end;
+    gap: 2rem;
+    font-size: 0.9rem;
+    opacity: 0.6;
+}
+.right .order .order-right {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: end;
+    padding-bottom: 0.5rem;
+}
+.right .order .order-right .price {
+    color: var(--color-secondary);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.right .order .order-right .status.delivered {
+    color: green;
+}
+.right .order .order-right .status.pending {
+    color: yellow;
+}
+.right .order .order-right .status.canceled {
+    color: var(--color-red);
+}

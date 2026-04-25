@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../../variables.css">
+    <title>Takeaway</title>
+</head>
+<body>
+    <header>
+        <a href="../home-page/index.html">
+            <h1 class="logo">
+                <span style="color: var(--color-primary-container);">Take</span><span style="color: var(--color-secondary-container);">away</span> 
+            </h1>
+        </a>
+        <div class="navbar">
+            <a href="../about-us/index.html">About Us</a>
+            <a href="../contact-us/index.html">Contact Us</a>
+            <a href="../feedback/index.html">Feedback</a>
+            <a href="#" class="active">Comments</a>
+        </div>
+        <div class="profile">
+            <a href="../user-profile/index.html">
+                <img src="../../images/avatar.jpg" alt="profile" width="60">
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="left">
+            <h1>Student Stories</h1>
+            <div class="container">
+                <div class="item">
+                    <div class="profile">
+                        <img src="../../images/avatar.jpg" alt="" width="70">
+                        <div class="info">
+                            <p class="name">Alex Johnson</p>
+                            <p class="date">2 hours ago</p>
+                        </div>
+                    </div>
+                    <div class="comment-body">
+                        "Honestly, the best platform for getting textbooks at a reasonable price. I saved over $200 this semester just by checking here first. The pickup was smooth and the seller was super chill. Highly recommend to anyone on a budget!"
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="profile">
+                        <img src="../../images/avatar.jpg" alt="" width="70">
+                        <div class="info">
+                            <p class="name">Alex Johnson</p>
+                            <p class="date">2 hours ago</p>
+                        </div>
+                    </div>
+                    <div class="comment-body">
+                        "Honestly, the best platform for getting textbooks at a reasonable price. I saved over $200 this semester just by checking here first. The pickup was smooth and the seller was super chill. Highly recommend to anyone on a budget!"
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="profile">
+                        <img src="../../images/avatar.jpg" alt="" width="70">
+                        <div class="info">
+                            <p class="name">Alex Johnson</p>
+                            <p class="date">2 hours ago</p>
+                        </div>
+                    </div>
+                    <div class="comment-body">
+                        "Honestly, the best platform for getting textbooks at a reasonable price. I saved over $200 this semester just by checking here first. The pickup was smooth and the seller was super chill. Highly recommend to anyone on a budget!"
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="profile">
+                        <img src="../../images/avatar.jpg" alt="" width="70">
+                        <div class="info">
+                            <p class="name">Alex Johnson</p>
+                            <p class="date">2 hours ago</p>
+                        </div>
+                    </div>
+                    <div class="comment-body">
+                        "Honestly, the best platform for getting textbooks at a reasonable price. I saved over $200 this semester just by checking here first. The pickup was smooth and the seller was super chill. Highly recommend to anyone on a budget!"
+                    </div>
+                </div>
+            </div>
+        </div>
+        <form class="bottom" id="form">
+           <p class="title">
+                Leave a comment
+           </p>
+           <div class="profile">
+                <img src="../../images/avatar.jpg" alt="" width="70">
+                <p class="name">Alex Johnson</p>
+           </div>
+           <textarea name="comment" id="user-comment" placeholder="Share you story with others"></textarea>
+           <input type="submit" value="comment">
+        </form>
+    </main>
+     <script>
+        const form = document.getElementById("form");
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+        })
+    </script>
+</body>
+</html>

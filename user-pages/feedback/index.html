@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../../variables.css">
+    <title>Takeaway</title>
+</head>
+<body>
+    <header>
+        <a href="../home-page/index.html">
+            <h1 class="logo">
+                <span style="color: var(--color-primary-container);">Take</span><span style="color: var(--color-secondary-container);">away</span> 
+            </h1>
+        </a>
+        <div class="navbar">
+            <a href="../about-us/index.html">About Us</a>
+            <a href="../contact-us/index.html">Contact Us</a>
+            <a href="#" class="active">Feedback</a>
+            <a href="../comments/index.html">Comments</a>
+        </div>
+        <div class="profile">
+            <a href="../user-profile/index.html">
+                <img src="../../images/avatar.jpg" alt="profile" width="60">
+            </a>
+        </div>
+    </header>
+    <form method="post" id="form">
+        <h1 class="title">
+            We value your voice !
+        </h1>
+        <div class="experience">
+            <p class="title">
+                How was you experience today?
+            </p>
+            <div class="container">
+                <div class="item">
+                    <div class="image-container">
+                        <img src="../../icons/terrible.png" alt="" width="40">
+                    </div>
+                    <p class="tag">Terrible</p>
+                </div>
+                <div class="item">
+                    <div class="image-container">
+                        <img src="../../icons/bad.png" alt="" width="40">
+                    </div>
+                    <p class="tag">Bad</p>
+                </div>
+                <div class="item">
+                    <div class="image-container">
+                        <img src="../../icons/okay.png" alt="" width="40">
+                    </div>
+                    <p class="tag">Okey</p>
+                </div>
+                <div class="item">
+                    <div class="image-container">
+                        <img src="../../icons/good.png" alt="" width="40">
+                    </div>
+                    <p class="tag">Good</p>
+                </div>
+                <div class="item">
+                    <div class="image-container">
+                        <img src="../../icons/great.png" alt="" width="40">
+                    </div>
+                    <p class="tag">Great</p>
+                </div>
+            </div>
+        </div>
+        <div class="message">
+            <p class="title">
+                Tell us more details
+            </p>
+            <textarea name="message" id="user-message" placeholder="Tell us what's on you mind"></textarea>
+            <input type="submit" value="Submit Feedback" class="submit">
+        </div>
+    </form>
+    <script>
+        document.querySelectorAll('.image-container').forEach(container => {
+            container.addEventListener('click', () => {
+                // Remove 'selected' from all (so only one is active at a time)
+                document.querySelectorAll('.image-container').forEach(c => c.classList.remove('selected'));
+                // Add to the clicked one
+                container.classList.add('selected');
+            });
+        });
+        
+        const form = document.getElementById("form");
+            form.addEventListener('submit', e => {
+                e.preventDefault();
+        })
+    
+    </script>
+</body>
+</html>

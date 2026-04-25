@@ -1,0 +1,79 @@
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 3rem;
+    padding-top: 3rem;
+}
+form h1 {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+form .experience {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+form .experience .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+}
+form .experience .container .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.2rem;
+}
+form .experience .container .item .image-container {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    padding: 1rem;
+    cursor: pointer;
+    overflow: hidden;
+}
+form .experience .container .item .image-container.selected {
+    background-color: var(--color-pale-secondary);
+}
+form .message {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding-left: 32%;
+    gap: 1rem;
+}
+form .message textarea {
+    min-width: 35rem;
+    min-height: 10rem;
+    border-radius: var(--radius-xl);
+    padding: 1rem;
+}
+form .submit {
+    width: 54%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-primary);
+    padding: 1rem 3rem;
+    border-radius: var(--radius-xl);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+form .submit:hover {
+    opacity: 0.9;
+}
+

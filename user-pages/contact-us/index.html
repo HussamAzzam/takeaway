@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../../variables.css">
+    <title>Takeaway</title>
+</head>
+<body>
+    <header>
+        <a href="../home-page/index.html">
+            <h1 class="logo">
+                <span style="color: var(--color-primary-container);">Take</span><span style="color: var(--color-secondary-container);">away</span> 
+            </h1>
+        </a>
+        <div class="navbar">
+            <a href="../about-us/index.html">About Us</a>
+            <a href="#" class="active">Contact Us</a>
+            <a href="../feedback/index.html">Feedback</a>
+            <a href="../comments/index.html">Comments</a>
+        </div>
+        <div class="profile">
+            <a href="../user-profile/index.html">
+                <img src="../../images/avatar.jpg" alt="profile" width="60">
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="left">
+            <h1>Get in Touch</h1>
+            <form action="" method="POST" id="form">
+                <div class="top">
+                    <div class="field">
+                        <label for="user-name">Name</label>
+                        <input type="text" name="name" id="user-name" placeholder="Alex Chen">
+                    </div>
+                    <div class="field">
+                        <label for="user-email">Email</label>
+                        <input type="email" name="email" id="user-email" placeholder="alex.c@university.edu">
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="user-subject">Subject</label>
+                    <input type="text" name="subject" id="user-subject" placeholder="Message Title">
+                </div>
+                <div class="field">
+                    <label for="user-message">Message</label>
+                    <textarea name="message" id="user-message" placeholder="Tell us how we can hepl"></textarea>
+                </div>
+                <input type="submit" value="Send Message" class="submit">
+            </form>
+        </div>
+
+        <div class="right">
+            <p class="title">Contact Info</p>
+            <div class="container">
+                <div class="item">
+                    <img src="../../icons/mail.png" alt="" width="30">
+                    <div>
+                        <p class="name">
+                            Email Us
+                        </p>
+                        <p class="value">
+                            takeaway@gmail.com
+                        </p>
+                    </div>
+                    
+                </div>
+                <div class="item">
+                    <img src="../../icons/phone.png" alt="" width="30">
+                    <div>
+                        <p class="name">
+                            Call Us
+                        </p>
+                        <p class="value">
+                            (555) 123-4567
+                        </p>
+                    </div>
+                    
+                </div>
+                <div class="item">
+                    <img src="../../icons/location.png" alt="" width="30">
+                    <div>
+                         <p class="name">
+                            Office Location 
+                        </p>
+                        <p class="value">
+                            Ma`an, AHU university
+                        </p>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </main>
+    <script>
+        const form = document.getElementById("form");
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+        })
+    </script>
+</body>
+</html>
