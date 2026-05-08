@@ -1,0 +1,56 @@
+main {
+    display: flex;
+    gap: 5rem;
+}
+h1 {
+    color: var(--color-primary-container);
+}
+main .container {
+     width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+main .body {
+    width: 100%;
+}
+.body table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 2rem;
+}
+tr {
+    margin-top: 5rem;
+}
+.titles td {
+    font-size: 1rem;
+    font-weight: 500;
+    opacity: 0.5;
+}
+.order-id {
+    font-weight: 600;
+    color: var(--color-primary-container);
+}
+.username {
+    font-weight: 500;
+}
+.date {
+    opacity: 0.6;
+}
+.price {
+    font-weight: 600;
+    color: var(--color-primary-container);
+}
+.status {
+    font-weight: 500;
+}
+.pending {
+    color: yellow;
+}
+.delevired {
+    color: green;
+}
+.cancaled {
+    color: red;
+}

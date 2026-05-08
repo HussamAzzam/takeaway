@@ -1,0 +1,184 @@
+main {
+    display: flex;
+     display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 5rem;
+}
+.container {
+    width: 100%;
+    padding-right: 5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-bottom: 10rem;
+}
+.container .header {
+    width: 100%;
+    display: flex;  
+    justify-content: space-between;
+    align-items: center;
+    color: var(--color-primary-container);
+}
+.header .add-btn {
+    background-color: var(--color-primary-container);
+    color: white;
+    padding: 0.5rem 2rem;
+    border-radius: var(--radius-lg);
+}
+.header .add-btn:hover {
+    opacity: 0.9;
+}
+
+.body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+}
+.body .numbers {
+    display: flex;
+    align-items: center;
+    gap: 10rem;
+}
+.numbers .number-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+    gap: 2rem;
+    border-left: 0.3rem solid var(--color-primary-container);
+    border-radius: 1rem;
+}
+.numbers .number-container.admins-number {
+    border-left: 0.3rem solid var(--color-secondary-container);
+}
+.numbers .number-container .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.numbers .number-container .info .title {
+    font-size: 0.8rem;
+    font-weight: 500;
+    opacity: 0.5;
+}
+.numbers .number-container .info .number {
+    font-size: 2rem;
+    font-weight: 600;
+}
+.numbers .number-container .info .number.us-number {
+    color: var(--color-primary-container);
+}
+.numbers .number-container .info .number.ad-number {
+    color: var(--color-secondary-container);
+}
+
+.bottom-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.bottom-section .searchbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.bottom-section .searchbar input {
+    width: 50%;
+    border: 1px solid gray;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-lg);
+}
+
+.bottom-section .searchbar .search-btn {
+    background-color: var(--color-primary-container);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-lg);
+    font-weight: 500;
+
+}
+.bottom-section .searchbar .search-btn:hover {
+    opacity: 0.9;
+}
+
+.bottom-section .users-container {
+    width: 100%;
+    display: flex;  
+    flex-direction: column;
+    gap: 2rem;
+}
+.bottom-section .users-container .titles {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    opacity: 0.5;
+    font-weight: 600;
+}
+.bottom-section .users-container .titles p {
+    width: 30%;
+}
+.bottom-section .users-container .list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.bottom-section .users-container .list .user {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.bottom-section .users-container .list .user div,
+.bottom-section .users-container .list .user button{
+    width: 30%;
+}
+
+.bottom-section .users-container .list .user .profile {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5rem;
+}
+.bottom-section .users-container .list .user .profile img {
+    width: 3.5rem;
+    height: 3.5rem;
+    object-fit: cover;
+}
+.bottom-section .users-container .list .user .profile .name {
+    width: 150%;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+.bottom-section .users-container .list .user .profile .email {
+    font-size: 0.8rem;
+    font-weight: 400;
+    opacity: 0.6;
+}
+.bottom-section .users-container .list .user .status {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.bottom-section .users-container .list .user .delete-container {
+    padding-left: 0.5rem;
+}
+.bottom-section .users-container .list .user .delete-btn {
+    width: 3rem;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    object-fit: cover;
+    padding: 0.2rem;
+    border-radius: var(--radius-lg);
+    transition: 0.2s all ease-in-out;
+}
+.bottom-section .users-container .list .user .delete-btn:hover {
+    background-color: hsl(0, 100%, 50%, 0.3);
+}
